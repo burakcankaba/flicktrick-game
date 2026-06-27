@@ -2,7 +2,7 @@
   "expo": {
     "name": "FlickTrick",
     "slug": "FlickTrick",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -13,17 +13,42 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
-    },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+      "bundleIdentifier": "com.kababurakcan.flicktrick",
+      "buildNumber": "10",
+      "supportsTablet": false,
+      "infoPlist": {
+        "CFBundleDevelopmentRegion": "en",
+        "CFBundleLocalizations": [
+          "en",
+          "en"
+        ],
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSUserTrackingUsageDescription": "We need this permission to show you more relevant ads."
       },
-      "edgeToEdgeEnabled": true
+      "entitlements": {
+        "com.apple.developer.game-center": true
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": [
+  [
+    "react-native-google-mobile-ads",
+    {
+      "iosAppId": "ca-app-pub-5735480948238586~2757417047",
+      "androidAppId": "ca-app-pub-3940256099942544~3347511713",
+      "userTrackingUsageDescription": "We need this permission to show you more relevant ads.",
+      "skAdNetworkIdentifiers": [
+        "cstr6suwn9.skadnetwork",
+        "4fzdc2evr5.skadnetwork",
+        "2fnua5tdw4.skadnetwork"
+      ]
+    }
+  ],
+  "expo-tracking-transparency"
+],
+    "extra": {
+      "eas": {
+        "projectId": "ee2e3102-94e0-4b64-9a1d-8b3ddd11b7c6"
+      }
     }
   }
 }
